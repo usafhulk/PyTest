@@ -1,0 +1,44 @@
+# Overwrite .gitignore (PowerShell)
+@"
+# Python caches and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test, coverage, and build artefacts
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local config and secrets
+.env
+.env.*
+
+# Editor and IDE settings
+.vscode/
+.idea/
+
+# Misc
+*.log
+*.sqlite3
+
+# Project/tooling specific
+.clinerules/
+
+# Optional: ignore GitHub metadata (CI/workflows). Uncomment only if intentional.
+# .github/
+"@ > .gitignore
+
+git add .gitignore
+git commit -m "Update .gitignore with common Python and project ignores"
